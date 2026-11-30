@@ -1,0 +1,9 @@
+{
+  "name": "NuZ",
+  "logo": "/icons/workspace-192.png",
+  "icon": "web/static/icons/workspace-1024.png",
+  "command": "nuz",
+  "applicationId": "dev.workspace.desktop",
+  "resourcePrefix": "workspace",
+  "dataDirectory": "workspace-desktop"
+}

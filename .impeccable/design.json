@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-15T22:35:41.571Z",
+  "title": "Design System: NuZ",
+  "extensions": {
+    "shadows": [
+      {
+        "name": "floating-surface",
+        "value": "0 8px 24px #49372b12,0 2px 4px #49372b08",
+        "purpose": "Existing floating menus and dialogs."
+      }
+    ],
+    "motion": [
+      {
+        "name": "overlay-feedback",
+        "value": "140ms",
+        "purpose": "Existing button paint transitions and modal fade; respect reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1100px"
+      },
+      {
+        "name": "stacked-work-areas",
+        "value": "760px"
+      },
+      {
+        "name": "horizontal-settings-navigation",
+        "value": "520px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Overlay primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Confirmed primary action, without changing its behavior.",
+      "html": "<button class=\"ds-primary\">Save settings</button>",
+      "css": ".ds-primary{padding:6px 12px;min-height:32px;border:1px solid #164e3c;border-radius:6px;background:#164e3c;color:white;font:500 12px/18px Inter,sans-serif}.ds-primary:hover{background:#123e30}.ds-primary:focus-visible{outline:2px solid #164e3c;outline-offset:2px;}.ds-primary:disabled{opacity:.45}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Neutral supporting action.",
+      "html": "<button class=\"ds-secondary\">Cancel</button>",
+      "css": ".ds-secondary{padding:6px 12px;min-height:32px;border:1px solid #e8e2de;border-radius:6px;background:#fffdfb;color:#292725;font:500 12px/18px Inter,sans-serif}.ds-secondary:hover{background:#f2f5f1}.ds-secondary:focus-visible{outline:2px solid #164e3c;outline-offset:2px;}"
+    },
+    {
+      "name": "Settings field",
+      "kind": "input",
+      "description": "Existing settings text field.",
+      "html": "<label class=\"ds-label\">Name<input class=\"ds-field\" value=\"Workspace\"></label>",
+      "css": ".ds-label{display:grid;gap:8px;font:500 12px/18px Inter,sans-serif;color:#292725}.ds-field{height:38px;padding:8px 11px;border:1px solid #e8e2de;border-radius:6px;background:#ffffffbd;color:#292725;font:400 12px/18px Inter,sans-serif;box-sizing:border-box}.ds-field:focus-visible{outline:2px solid #164e3c;outline-offset:2px;}"
+    },
+    {
+      "name": "Sidebar item",
+      "kind": "nav",
+      "description": "Current sidebar selection treatment.",
+      "html": "<button class=\"ds-nav\" aria-current=\"page\">Workspaces</button>",
+      "css": ".ds-nav{padding:10px;border:0;border-radius:6px;background:transparent;color:#292725;font:500 13px/20px Inter,sans-serif}.ds-nav:hover,.ds-nav[aria-current=page]{background:#e8f2ec;color:#246644}.ds-nav:focus-visible{outline:2px solid #164e3c;outline-offset:2px;}"
+    },
+    {
+      "name": "Workspace status",
+      "kind": "chip",
+      "description": "Existing running-state label.",
+      "html": "<span class=\"ds-status\">Running</span>",
+      "css": ".ds-status{display:inline-block;padding:4px 10px;border-radius:4px;background:#e8f2ec;color:#246644;font:500 11px/18px Inter,sans-serif}"
+    },
+    {
+      "name": "Workspace surface",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat container; content and layout are owned by the workspace component.",
+      "html": "<article class=\"ds-panel\">Workspace</article>",
+      "css": ".ds-panel{padding:16px;border:1px solid #e8e2de;border-radius:8px;background:#fffdfb;color:#292725;font:600 13px/20px Inter,sans-serif}"
+    }
+  ],
+  "narrative": {
+    "overview": "The user authorized a full GUI redesign including visual composition, proportions and grouping. NuZ uses a compact rail, persistent preview and agent work areas, master-detail integration editing and restrained T3/shadcn-like components, with its current palette and operational capabilities preserved.",
+    "keyCharacteristics": [
+      "Compact navigation rail",
+      "Persistent preview and agent work areas",
+      "Master-detail configuration",
+      "Fine separators",
+      "Explicit states"
+    ],
+    "dos": [
+      "Do preserve the user's palette, factual content, operational capabilities and data.",
+      "Do fix visual inconsistencies at their owning shared style or component.",
+      "Do keep selected, focused, disabled and destructive states distinguishable."
+    ],
+    "donts": [
+      "Don't add decorative cards, invented status information or additional configuration fields.",
+      "Don't replace Flowbite/Svelte behavior with a new library for a visual refinement.",
+      "Don't change backend, workspace configuration, installed NuZ or running resources.",
+      "Don't run tests, builds or automated detectors for this task. Report visual coverage honestly."
+    ]
+  }
+}

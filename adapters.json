@@ -1,0 +1,24 @@
+{
+  "default": "command",
+  "adapters": [
+    {
+      "id": "command",
+      "factory": "adapter_command:CommandAdapter",
+      "name": "NuZ workspace API",
+      "creation": "configured",
+      "settings": [],
+      "definition": {
+        "id": "my-stack",
+        "name": "My stack",
+        "adapter": "command",
+        "projects": [{"id": "app", "path": "/path/to/your/repository", "branch": "main"}],
+        "skill": "Inspect the selected repositories and their development documentation using nuz_workspace. Derive preparation steps, resources, services, previews and meaningful readiness checks from the actual project and the requested environment. Do not assume a framework, service topology or infrastructure. Configure the plan and checks before preparation. Run the declared resource and step operations, start the workspace supervisor and verify through NuZ. Diagnose failures and repair their causes without weakening checks. If requirements or credentials are missing, stop and report the blocker. Do not modify other workspaces or perform destructive actions without authorization.",
+        "services": [],
+        "steps": [],
+        "resources": [],
+        "views": [],
+        "checks": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Project instructions
+
+- Do not write, run, or recreate tests. Do not run test suites, browser tests, smoke tests, or test commands as part of implementation or verification.
+- To restart NuZ Dev, run `node scripts/restart-dev.mjs` from this repository. It hands restart to a detached process before stopping NuZ Dev Electron and the runtime, then reopens both. Completion is recorded only after Electron reports its window ready. Never run an inline stop-then-start sequence from a NuZ terminal: shutdown kills that terminal and prevents the start command from running. The current Pi terminal closes during restart; do not promise session survival. The command's initial response confirms handoff, not readiness. Read `~/Library/Application Support/workspace-desktop/development/restart-status.json` for completion and `development/logs/restart.log` in the same data directory for errors. Do not restart the installed NuZ application.
